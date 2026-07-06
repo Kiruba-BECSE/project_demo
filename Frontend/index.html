@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Attendance</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Student Attendance System</h1>
+
+  <h3>Add Student</h3>
+  <input id="nameInput" placeholder="Name">
+  <input id="rollInput" placeholder="Roll No">
+  <button onclick="addStudent()">Add Student</button>
+
+  <h3>Mark Attendance — <span id="today"></span></h3>
+  <table id="studentTable" border="1" cellpadding="8">
+    <tr><th>Name</th><th>Roll No</th><th>Status</th></tr>
+  </table>
+
+  <button onclick="submitAttendance()">Submit Attendance</button>
+  <br><br>
+  <a href="records.html">View Attendance Records</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
